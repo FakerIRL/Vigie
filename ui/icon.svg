@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5E8BFF"/>
+      <stop offset="0.55" stop-color="#3B4BF5"/>
+      <stop offset="1" stop-color="#7B3FF2"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#E4E9FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="29" fill="url(#bg)"/>
+  <rect width="128" height="128" rx="29" fill="url(#shine)"/>
+  <path d="M64 22 98 35v25c0 22-14.5 39.5-34 46-19.5-6.5-34-24-34-46V35z" fill="url(#shield)"/>
+  <path d="M41 64c6.5-9.5 14-14 23-14s16.5 4.5 23 14c-6.5 9.5-14 14-23 14s-16.5-4.5-23-14z" fill="#3B4BF5"/>
+  <circle cx="64" cy="64" r="8.5" fill="#fff"/>
+  <circle cx="64" cy="64" r="4" fill="#1B1F6B"/>
+</svg>

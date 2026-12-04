@@ -1,0 +1,6 @@
+RegisterCommand('safeshop', function()
+    TriggerServerEvent('safe_shop:buy', 'bread', 2)
+    TriggerServerEvent('safe_shop:give', 3, 'water', 1)
+    TriggerServerEvent('safe_shop:sell')
+    local ok = lib.callback.await('safe_shop:price', false, 'bread')
+end)
